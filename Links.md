@@ -10,4 +10,4 @@ Sonarr\
 -[Sonarr](https://sonarr.tv/)
 
 Radarr\
-
+-[Radarr](https://radarr.video/)
